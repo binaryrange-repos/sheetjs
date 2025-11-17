@@ -18,6 +18,15 @@
 > of the `SheetJS/sheetjs` repository on GitHub includes all commits through
 > `515d1c6f2e1d3ca422ee9198b177cfd926434936`.
 
+> [!NOTE]
+> ### 🔒 Security Fixes (Version 0.20.2)
+>
+> This version includes fixes for known security vulnerabilities:
+> - **CVE-2023-30533** (GHSA-4r6h-8v6p-xvw6): Prototype Pollution vulnerability
+> - **CVE-2024-22363** (GHSA-5pgg-2g8v-p4x9): Regular Expression Denial of Service (ReDoS)
+>
+> Security utilities are provided in the `/security` directory. See [SECURITY.md](SECURITY.md) for details.
+
 The SheetJS Community Edition offers battle-tested open-source solutions for
 extracting useful data from almost any complex spreadsheet and generating new
 spreadsheets that will work with legacy and modern software alike.
